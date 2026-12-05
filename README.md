@@ -8,7 +8,7 @@ After 26 years of software development at Sharp, I founded [crossroads inc.](htt
 ### What I do
 
 **💼 Consulting**
-DX & business reform / Advisor for Osaka & Nara Prefectures
+DX & business reform
 
 **🧩 Workshops**
 Workshop design & facilitation / Completed the Aoyama Gakuin Univ. WSD program
